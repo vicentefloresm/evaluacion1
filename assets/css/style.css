@@ -1,0 +1,138 @@
+#titulo {
+    color: deeppink;
+    font-size: 800%;
+    margin-top: 30%;
+}
+
+.top {
+    margin-bottom: 8%;
+}
+
+.info {
+    background-color: deeppink;
+    color: white;
+    margin: 0%;
+    padding: 0.2em;
+    display: inline-block;
+}
+
+body {
+    background-image: url(/assets/imgs/green-day-por2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-position-y: 0%;
+    background-size: 100%;
+}
+
+p {
+    margin: 0%;
+    font-size: 200%;
+}
+
+h2 {
+    font-size: 250%;
+    margin-left: 30%;
+    text-align: center;
+    text-align-last: left;
+}
+
+#grantexto {
+    background-color: lightgray;
+    display: inline-block;
+    padding: 20px;
+    font-size: 250%;
+}
+
+.cuadros {
+    background-color: gray;
+}
+
+
+
+.paises {
+    border-style: groove;
+    border-color: blueviolet;
+    border-radius: 2%;
+    margin: 1%;
+}
+
+
+
+#colombia {
+    font-size: 150%;
+    background-color: yellow;
+}
+
+#textocolombia {
+    margin-left: 25%;
+}
+
+#greenday_CO {
+    width: 100%;
+}
+
+#chile {
+    font-size: 150%;
+    background-color: rgba(255, 0, 0, 0.664);
+    color: rgb(0, 0, 172);
+    opacity: 95%;
+}
+
+#greenday_CL {
+    width: 100%;
+}
+
+#peru {
+    font-size: 150%;
+    background-color: rgb(156, 0, 0);
+}
+
+#greenday_PE {
+    width: 100%;
+}
+
+.foto {
+    border-radius: 5%;
+    transition: ease;
+}
+
+.foto:hover {
+    transform: scale(1.1);
+}
+
+main {
+    background-color: yellowgreen;
+    display: inline-block;
+    padding-top: 80px;
+}
+
+#argentinaentradas {
+    background-color: lightblue;
+    display: inline-block;
+    padding-right: 1000px;
+    padding-bottom: 30px;
+}
+
+#brasilentradas {
+    background-color: greenyellow;
+    display: inline-block;
+    padding-bottom: 30px;
+}
+
+#entradasbr {
+    width: 48%;
+}
+
+#textobrasil {
+    margin-left: 15%;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 30px;
+}
+
+#enlaces{
+    color: greenyellow;
+}
