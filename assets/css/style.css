@@ -44,6 +44,8 @@ h2 {
 }
 
 .cuadros {
+    display: flex;
+    gap: 0px;
     background-color: gray;
 }
 
@@ -107,10 +109,19 @@ main {
 }
 
 #argentinaentradas {
+    display: flex;
     background-color: lightblue;
     display: inline-block;
     padding-right: 1000px;
     padding-bottom: 30px;
+}
+
+#concertarg{
+    width: 60%;
+}
+
+.portadasentradas{
+   display: flex;
 }
 
 #brasilentradas {
